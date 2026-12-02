@@ -1,0 +1,21 @@
+{
+  "name": "usahkanrumahitu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video kinetic typography 9:16 'Kita Usahakan Rumah Itu' (Remotion, 1080x1920 @ 30fps)",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts KitaUsahakanRumah out/KitaUsahakanRumah.mp4",
+    "still": "remotion still src/index.ts KitaUsahakanRumah out/preview.png --frame=90"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}
